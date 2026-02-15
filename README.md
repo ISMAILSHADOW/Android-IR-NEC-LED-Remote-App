@@ -10,10 +10,7 @@ So this project is the final very simple remote app i made to explore IR and con
 I am publishing this in a repo so it can be a learning resource or reference for anyone wanting to explore this topic.
 It contains a very simple implementation of the Extended NEC protocol which is the standard for a lot of IR devices.
 
-<video width="100%" controls>
-  <source src="assets/video.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+https://github.com/user-attachments/assets/e43e69fc-9f52-44f7-9645-b941d1b67c6f
 
 And below i am documenting the process i took to reverse engineer the protocol.
 
